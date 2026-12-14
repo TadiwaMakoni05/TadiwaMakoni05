@@ -11,14 +11,14 @@ I'm a passionate developer who loves coding. I enjoy solving complex problems, l
 
 
 ## 🌱 Currently Learning
-- Typescript
-- Next Js
 - React Native
 
 ## 📫 Connect with Me
 - Whatsapp: +263772675611
 - LinkedIn: https://www.linkedin.com/in/tadiwa-makoni-95006a2a4/
 - Email: tadiwa.makoni13@gmail.com
+- Website: [Visit My Portfolio](https://tadiwa-makoni.vercel.app)
+
 
 💡 *Collaborate. Grow. Innovate!*
 
