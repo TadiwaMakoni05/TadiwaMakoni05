@@ -14,7 +14,7 @@ I'm a passionate developer who loves coding. I enjoy solving complex problems, l
 - React Native
 
 ## 📫 Connect with Me
-- Whatsapp: +263772675611
+- Whatsapp: [+263772675611](https://wa.me/263772675611?text=Hi%2C%20I%20found%20you%20on%20GitHub!)
 - LinkedIn: https://www.linkedin.com/in/tadiwa-makoni-95006a2a4/
 - Email: tadiwa.makoni13@gmail.com
 - Website: [Visit My Portfolio](https://tadiwa-makoni.vercel.app)
